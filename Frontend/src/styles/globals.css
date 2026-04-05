@@ -1,0 +1,1016 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =============================================================================
+   🎨 WONJourney Design System - Global Variables
+   ============================================================================= */
+
+/* -----------------------------------------------------------------------------
+   🌞 LIGHT THEME (기본)
+   ----------------------------------------------------------------------------- */
+
+/* 공통 brand 색상 (light/dark 공통) */
+:root {
+  --brand-main: #487AFF;
+  --brand-main-foreground: #ffffff;
+  --brand-main-background: #000000;
+  
+  /* 시장 색상 (트리맵과 동일) */
+  --market-positive: #04974bff;
+  --market-negative: #c8080fff;
+  --market-neutral: #cececeff;
+  
+  /* Primary 색상 (brand-main 별칭) */
+  --primary: var(--brand-main);
+  --primary-foreground: var(--brand-main-foreground);
+  
+  /* 차트 색상 (재무제표 차트용) */
+  --chart-pink: #f48fb1;
+  --chart-yellow: #ffc107;
+  --chart-blue: #42a5f5;
+  --chart-orange: #ffb74d;
+  --chart-green: #a5d6a7;
+  --chart-purple: #ba68c8;
+  --chart-light-blue: #90caf9;
+  --chart-light-green: #9ccc65;
+  --chart-red: #ef5350;
+  --chart-light-green-alt: #4caf50;
+  --chart-sky-blue: #29b6f6;
+  --chart-gray: #aaaaaa;
+  --chart-lime: #ffeb3b;
+  --chart-green-alt: #81c784;
+  --chart-orange-alt: #ffa726;
+  --chart-green-alt2: #66bb6a;
+}
+
+:root {
+  /* Core Colors */
+  --background: #f2f6ff;
+  --foreground: #0f172a;
+
+  /* Surfaces */
+  --surface: #ffffff;
+  --surface-elevated: #f8fafc;
+  --surface-translucent: rgba(255, 255, 255, 0.55);
+
+  /* Card */
+  --card: var(--surface);
+  --card-foreground: var(--foreground);
+
+  /* Input */
+  --input-background: #ffffff;
+  --input: rgba(0, 0, 0, 0.1);
+  --input-hover: #3b82f6;
+
+  /* Muted */
+  --muted: #ececf0;
+  --muted-foreground: #717182;
+
+  /* Brand Sub Colors */
+  --brand-sub1: #2862FF;
+  --brand-sub2: #0067ac;
+  --brand-sub3: #253a71;
+  --brand-sub4: #123f6d;
+
+  /* Accent */
+  --accent: #e9ebef;
+  --accent-foreground: #030213;
+
+  /* Destructive */
+  --destructive: #d4183d;
+  --destructive-foreground: #ffffff;
+
+  /* Border */
+  --border: rgba(0, 0, 0, 0.115);
+  --border-translucent: rgba(255, 255, 255, 0.3);
+
+  /* Heatmap */
+  --heatmap: rgba(0, 0, 0, 0.08);
+  --heatmap-translucent: rgba(255, 255, 255, 0.3);
+
+  /* Focus */
+  --ring: rgba(0, 0, 0, 0.1);
+
+  /* Radius & Blur */
+  --radius: 0.625rem;
+  --backdrop-blur: blur(16px);
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+
+  --shadow-card: 0 6px 20px rgba(0, 0, 0, 0.06);
+  --shadow-glass: 0 8px 30px rgba(0, 0, 0, 0.1);
+
+  /* Spectrum */
+  --wj-1: #3b82f6;
+  --wj-2: #f97316;
+  --wj-3: #6366f1;
+  --wj-4: #facc15;
+  --wj-5: #10b981;
+  --wj-6: #ef4444;
+  --wj-7: #a855f7;
+  
+  /* Spectrum (별칭 - 하위 호환성) */
+  --wj-blue: var(--wj-1);
+  --wj-orange: var(--wj-2);
+  --wj-indigo: var(--wj-3);
+  --wj-yellow: var(--wj-4);
+  --wj-green: var(--wj-5);
+  --wj-red: var(--wj-6);
+  --wj-purple: var(--wj-7);
+
+
+
+
+  /* Neutrals */
+  --wj-gray-100: #f5f7fa;
+  --wj-gray-200: #e5e7eb;
+  --wj-gray-300: #d1d5db;
+  --wj-gray-400: #9ca3af;
+  --wj-gray-500: #6b7280;
+  --wj-gray-600: #4b5563;
+  --wj-gray-700: #374151;
+  --wj-gray-800: #1f2937;
+  --wj-gray-900: #111827;
+
+  /* Pastels */
+  --wj-pastel-red: #ffe8e8;
+  --wj-pastel-orange: #ffeedd;
+  --wj-pastel-yellow: #fff7cc;
+  --wj-pastel-green: #eaffee;
+  --wj-pastel-blue: #e8f1ff;
+  --wj-pastel-indigo: #ecebff;
+  --wj-pastel-purple: #f8e8ff;
+
+  /* Status */
+  --status-success: #10b981;
+  --status-warning: #facc15;
+  --status-danger: #ef4444;
+
+  --status-success-bg: #e8f8ee;
+  --status-warning-bg: #fff7d1;
+  --status-danger-bg: #ffe8e8;
+}
+
+/* -----------------------------------------------------------------------------
+   🌙 DARK THEME
+   ----------------------------------------------------------------------------- */
+.dark {
+  --background: #0a0d14;
+  --foreground: #f1f5f9;
+
+  --surface: #1a1d24;
+  --surface-elevated: #252831;
+  --surface-translucent: rgba(26, 29, 36, 0.95);
+
+  --card: var(--surface);
+  --card-foreground: var(--foreground);
+
+  --input-background: #252831;
+  --input: rgba(255, 255, 255, 0.12);
+  --input-hover: #487AFF;
+
+  --muted: #2a2d35;
+  --muted-foreground: #cbd5e1;
+
+  --accent: #2f3239;
+  --accent-foreground: #f1f5f9;
+
+  --destructive: #f87171;
+  --destructive-foreground: #ffffff;
+
+  --border: rgba(255, 255, 255, 0.12);
+  --border-translucent: rgba(255, 255, 255, 0.2);
+
+  --heatmap-border: rgba(255, 255, 255, 0.1);
+  --heatmap-translucent: rgba(255, 255, 255, 0.18);
+
+  --ring: rgba(72, 122, 255, 0.3);
+
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --shadow-glass: 0 12px 40px rgba(0, 0, 0, 0.5);
+
+  /* Spectrum */
+  --wj-1: #60a5fa;
+  --wj-2: #fb923c;
+  --wj-3: #818cf8;
+  --wj-4: #fcd34d;
+  --wj-5: #34d399;
+  --wj-6: #f87171;
+  --wj-7: #c084fc;
+  
+  /* Spectrum (별칭 - 하위 호환성) */
+  --wj-blue: var(--wj-1);
+  --wj-orange: var(--wj-2);
+  --wj-indigo: var(--wj-3);
+  --wj-yellow: var(--wj-4);
+  --wj-green: var(--wj-5);
+  --wj-red: var(--wj-6);
+  --wj-purple: var(--wj-7);
+
+  --wj-pastel-red: #4a2a2a;
+  --wj-pastel-orange: #4a3a2a;
+  --wj-pastel-yellow: #4a422a;
+  --wj-pastel-green: #2a4a3a;
+  --wj-pastel-blue: #2a3a4a;
+  --wj-pastel-indigo: #2f2a4a;
+  --wj-pastel-purple: #3f2a4a;
+
+  --status-success: #4ade80;
+  --status-warning: #fbbf24;
+  --status-danger: #f87171;
+
+  --status-success-bg: #1a3a2a;
+  --status-warning-bg: #3a2f1a;
+  --status-danger-bg: #3a1f1f;
+}
+
+/* =============================================================================
+   BASE
+   ============================================================================= */
+
+@layer base {
+  * {
+    @apply border-[var(--border)];
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+  }
+}
+
+/* =============================================================================
+   MARKET COLORS UTILITIES
+   ============================================================================= */
+
+@layer utilities {
+  .text-market-positive {
+    color: var(--market-positive);
+  }
+  
+  .text-market-negative {
+    color: var(--market-negative);
+  }
+  
+  .bg-market-positive {
+    background-color: var(--market-positive);
+  }
+  
+  .bg-market-negative {
+    background-color: var(--market-negative);
+  }
+  
+  /* Card & Surface Backgrounds */
+  .bg-card {
+    background-color: var(--card);
+  }
+  
+  .bg-surface {
+    background-color: var(--surface);
+  }
+  
+  .bg-surface-elevated {
+    background-color: var(--surface-elevated);
+  }
+  
+  .bg-muted {
+    background-color: var(--muted);
+  }
+  
+  .bg-input {
+    background-color: var(--input-background);
+  }
+  
+  /* Status Backgrounds */
+  .bg-status-success {
+    background-color: var(--status-success-bg);
+  }
+  
+  .bg-status-warning {
+    background-color: var(--status-warning-bg);
+  }
+  
+  .bg-status-danger {
+    background-color: var(--status-danger-bg);
+  }
+  
+  /* WONJourney Card Utility */
+  .wj-card {
+    background-color: var(--card);
+    color: var(--card-foreground);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+  }
+}
+
+/* =============================================================================
+   ANT DESIGN CARD DARK MODE OVERRIDE
+   ============================================================================= */
+
+/* Ant Design Card 다크모드 지원 */
+.ant-card {
+  background-color: var(--card) !important;
+  color: var(--card-foreground) !important;
+  border-color: var(--border) !important;
+}
+
+.ant-card-body {
+  background-color: var(--card) !important;
+  color: var(--card-foreground) !important;
+}
+
+.ant-card-head {
+  background-color: var(--card) !important;
+  color: var(--card-foreground) !important;
+  border-bottom-color: var(--border) !important;
+}
+
+.ant-card-head-title {
+  color: var(--card-foreground) !important;
+}
+
+.ant-card-extra {
+  color: var(--card-foreground) !important;
+}
+
+/* Ant Design Modal, Drawer, Popover 다크모드 지원 */
+.ant-modal-content {
+  background-color: var(--surface) !important;
+  color: var(--foreground) !important;
+}
+
+.ant-modal-header {
+  background-color: var(--surface) !important;
+  border-bottom-color: var(--border) !important;
+}
+
+.ant-modal-title {
+  color: var(--foreground) !important;
+}
+
+.ant-modal-body {
+  background-color: var(--surface) !important;
+  color: var(--foreground) !important;
+}
+
+.ant-modal-footer {
+  background-color: var(--surface) !important;
+  border-top-color: var(--border) !important;
+}
+
+.ant-drawer-content {
+  background-color: var(--surface) !important;
+  color: var(--foreground) !important;
+}
+
+.ant-drawer-header {
+  background-color: var(--surface) !important;
+  border-bottom-color: var(--border) !important;
+}
+
+.ant-drawer-title {
+  color: var(--foreground) !important;
+}
+
+.ant-drawer-body {
+  background-color: var(--surface) !important;
+  color: var(--foreground) !important;
+}
+
+.ant-popover-inner {
+  background-color: var(--surface) !important;
+  color: var(--foreground) !important;
+}
+
+.ant-popover-inner-content {
+  color: var(--foreground) !important;
+}
+
+.ant-popover-title {
+  color: var(--foreground) !important;
+}
+
+/* Ant Design Table 다크모드 지원 */
+.ant-table {
+  background-color: var(--surface) !important;
+  color: var(--foreground) !important;
+}
+
+.ant-table-thead > tr > th {
+  background-color: var(--muted) !important;
+  color: var(--foreground) !important;
+  border-bottom-color: var(--border) !important;
+}
+
+.ant-table-tbody > tr > td {
+  background-color: var(--surface) !important;
+  color: var(--foreground) !important;
+  border-bottom-color: var(--border) !important;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background-color: var(--surface-elevated) !important;
+}
+
+/* Ant Design Button 다크모드 지원 */
+/* Ant Design Button 다크모드 지원 */
+.ant-btn {
+  color: var(--foreground) !important;
+  border-color: var(--border) !important;
+  transition: background-color 0.2s, color 0.2s !important;
+}
+
+.ant-btn-default {
+  background-color: var(--surface) !important;
+  color: var(--foreground) !important;
+  border-color: var(--border) !important;
+}
+
+.ant-btn-default:hover,
+.ant-btn-default:focus {
+  background-color: var(--surface-elevated) !important;
+  color: var(--foreground) !important;
+  border-color: var(--brand-main) !important;
+}
+
+.ant-btn-primary {
+  background-color: var(--brand-main) !important;
+  color: var(--brand-main-foreground) !important;
+  border-color: var(--brand-main) !important;
+}
+
+.ant-btn-primary:hover,
+.ant-btn-primary:focus {
+  background-color: var(--brand-sub1) !important;
+  border-color: var(--brand-sub1) !important;
+}
+
+.ant-btn-text {
+  color: var(--foreground) !important;
+  background-color: transparent !important;
+  border-color: transparent !important;
+}
+
+.ant-btn-text:hover,
+.ant-btn-text:focus {
+  background-color: var(--accent) !important;
+  color: var(--foreground) !important;
+}
+
+.ant-btn:disabled,
+.ant-btn.ant-btn-disabled {
+  color: var(--muted-foreground) !important;
+  background-color: var(--muted) !important;
+  border-color: var(--border) !important;
+  opacity: 0.5 !important;
+}
+
+/* Navbar 메뉴 버튼 전용 스타일 */
+nav .ant-btn-text:hover,
+nav .ant-btn-text:focus,
+nav .ant-btn-text:active {
+  background-color: var(--accent) !important;
+  color: var(--accent-foreground) !important;
+}
+
+/* Ant Design Input 다크모드 지원 */
+.ant-input {
+  background-color: var(--input-background) !important;
+  color: var(--foreground) !important;
+  border-color: var(--border) !important;
+}
+
+.ant-input::placeholder {
+  color: var(--muted-foreground) !important;
+}
+
+.ant-select-selector {
+  background-color: var(--input-background) !important;
+  color: var(--foreground) !important;
+  border-color: var(--border) !important;
+}
+
+.ant-select-selection-item {
+  color: var(--foreground) !important;
+}
+
+.ant-select-selection-placeholder {
+  color: var(--muted-foreground) !important;
+}
+
+/* Ant Design Select 드롭다운 다크모드 지원 */
+.ant-select-dropdown {
+  background-color: var(--surface) !important;
+  border-color: var(--border) !important;
+}
+
+.ant-select-dropdown .rc-virtual-list {
+  background-color: var(--surface) !important;
+}
+
+.ant-select-item {
+  background-color: var(--surface) !important;
+  color: var(--foreground) !important;
+}
+
+.ant-select-item-option {
+  background-color: var(--surface) !important;
+  color: var(--foreground) !important;
+}
+
+.ant-select-item-option:hover {
+  background-color: var(--muted) !important;
+}
+
+.ant-select-item-option-selected {
+  background-color: var(--muted) !important;
+  color: var(--foreground) !important;
+}
+
+.ant-select-item-option-active {
+  background-color: var(--muted) !important;
+}
+
+.ant-select-item-empty {
+  color: var(--muted-foreground) !important;
+}
+
+/* Ant Design DatePicker 다크모드 지원 */
+.ant-picker {
+  background-color: var(--input-background) !important;
+  color: var(--foreground) !important;
+  border-color: var(--border) !important;
+}
+
+.ant-picker-input > input {
+  color: var(--foreground) !important;
+}
+
+.ant-picker-input > input::placeholder {
+  color: var(--muted-foreground) !important;
+}
+
+.ant-picker-suffix {
+  color: var(--muted-foreground) !important;
+}
+
+.ant-picker-clear {
+  color: var(--muted-foreground) !important;
+  background-color: var(--surface) !important;
+}
+
+.ant-picker-dropdown {
+  background-color: var(--surface) !important;
+  border-color: var(--border) !important;
+}
+
+.ant-picker-dropdown .ant-picker-panel {
+  background-color: var(--surface) !important;
+  border-color: var(--border) !important;
+}
+
+.ant-picker-panel {
+  background-color: var(--surface) !important;
+  border-color: var(--border) !important;
+}
+
+.ant-picker-panel-container {
+  background-color: var(--surface) !important;
+}
+
+.ant-picker-dropdown .ant-picker-panel-container {
+  background-color: var(--surface) !important;
+}
+
+.ant-picker-header {
+  color: var(--foreground) !important;
+  border-bottom-color: var(--border) !important;
+}
+
+.ant-picker-header-view {
+  color: var(--foreground) !important;
+}
+
+.ant-picker-header-view button {
+  color: var(--foreground) !important;
+}
+
+.ant-picker-content th {
+  color: var(--muted-foreground) !important;
+}
+
+.ant-picker-content td {
+  color: var(--foreground) !important;
+}
+
+.ant-picker-cell {
+  color: var(--foreground) !important;
+}
+
+.ant-picker-cell:hover:not(.ant-picker-cell-disabled):not(.ant-picker-cell-selected) .ant-picker-cell-inner {
+  background-color: var(--muted) !important;
+}
+
+.ant-picker-cell-selected .ant-picker-cell-inner {
+  background-color: var(--brand-main) !important;
+  color: var(--brand-main-foreground) !important;
+}
+
+.ant-picker-cell-today .ant-picker-cell-inner {
+  border-color: var(--brand-main) !important;
+}
+
+.ant-picker-cell-disabled {
+  color: var(--muted-foreground) !important;
+  opacity: 0.5 !important;
+}
+
+.ant-picker-dropdown .ant-picker-header {
+  background-color: var(--surface) !important;
+}
+
+.ant-picker-dropdown .ant-picker-content {
+  background-color: var(--surface) !important;
+}
+
+.ant-picker-dropdown .ant-picker-footer {
+  background-color: var(--surface) !important;
+  border-top-color: var(--border) !important;
+}
+
+.ant-picker-dropdown .ant-picker-footer button {
+  color: var(--foreground) !important;
+}
+
+.ant-picker-dropdown .ant-picker-ranges {
+  background-color: var(--surface) !important;
+}
+
+/* Ant Design Tabs 다크모드 지원 */
+.ant-tabs-tab {
+  color: var(--muted-foreground) !important;
+}
+
+.ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: var(--foreground) !important;
+}
+
+.ant-tabs-ink-bar {
+  background-color: var(--brand-main) !important;
+}
+
+.ant-tabs-content-holder {
+  color: var(--foreground) !important;
+}
+
+/* Ant Design List 다크모드 지원 */
+.ant-list-item {
+  color: var(--foreground) !important;
+  border-bottom-color: var(--border) !important;
+}
+
+.ant-list-item-meta-title {
+  color: var(--foreground) !important;
+}
+
+.ant-list-item-meta-description {
+  color: var(--muted-foreground) !important;
+}
+
+/* Ant Design Skeleton 다크모드 지원 */
+.ant-skeleton-content .ant-skeleton-title,
+.ant-skeleton-content .ant-skeleton-paragraph > li {
+  background: linear-gradient(90deg, var(--muted) 25%, var(--surface-elevated) 37%, var(--muted) 63%) !important;
+}
+
+/* Ant Design Progress 다크모드 지원 */
+.ant-progress {
+  color: var(--foreground) !important;
+}
+
+.ant-progress-text {
+  color: var(--foreground) !important;
+}
+
+.ant-progress-outer {
+  background-color: var(--muted) !important;
+}
+
+.ant-progress-inner {
+  background-color: var(--muted) !important;
+}
+
+.ant-progress-bg {
+  background-color: var(--brand-main) !important;
+}
+
+.ant-progress-circle-text {
+  color: var(--foreground) !important;
+}
+
+.ant-progress-circle-trail {
+  stroke: var(--muted) !important;
+}
+
+/* Progress 내부 모든 텍스트 강제 적용 */
+.ant-progress * {
+  color: var(--foreground) !important;
+}
+
+.ant-progress-circle .ant-progress-text {
+  color: var(--foreground) !important;
+  fill: var(--foreground) !important;
+}
+
+.ant-progress-line .ant-progress-text {
+  color: var(--foreground) !important;
+}
+
+.ant-progress-circle .ant-progress-text svg {
+  fill: var(--foreground) !important;
+}
+
+.ant-progress-circle .ant-progress-text svg text {
+  fill: var(--foreground) !important;
+}
+
+/* Progress 내부 모든 텍스트 강제 적용 - 더 구체적인 선택자 */
+.ant-progress *,
+.ant-progress span,
+.ant-progress div,
+.ant-progress p {
+  color: var(--foreground) !important;
+}
+
+/* Progress Circle SVG 텍스트 강제 */
+.ant-progress-circle .ant-progress-text svg text,
+.ant-progress-circle .ant-progress-text svg text tspan {
+  fill: var(--foreground) !important;
+  color: var(--foreground) !important;
+}
+
+/* Progress Circle 전체 텍스트 영역 */
+.ant-progress-circle .ant-progress-text {
+  color: var(--foreground) !important;
+  fill: var(--foreground) !important;
+}
+
+.ant-progress-line .ant-progress-text {
+  color: var(--foreground) !important;
+}
+
+/* SVG 내부 모든 요소 */
+.ant-progress-circle .ant-progress-text svg,
+.ant-progress-circle .ant-progress-text svg * {
+  fill: var(--foreground) !important;
+  color: var(--foreground) !important;
+}
+
+/* Ant Design Steps 다크모드 지원 */
+.ant-steps {
+  color: var(--foreground) !important;
+}
+
+.ant-steps-item-title,
+.ant-steps-item-title *,
+.ant-steps-item-title span,
+.ant-steps-item-title div {
+  color: var(--foreground) !important;
+}
+
+.ant-steps-item-description,
+.ant-steps-item-description *,
+.ant-steps-item-description span,
+.ant-steps-item-description div {
+  color: var(--muted-foreground) !important;
+}
+
+/* Steps 내부 모든 텍스트 강제 적용 - 더 구체적인 선택자 */
+.ant-steps-item-container .ant-steps-item-content .ant-steps-item-title,
+.ant-steps-item-container .ant-steps-item-content .ant-steps-item-title *,
+.ant-steps-item-container .ant-steps-item-content .ant-steps-item-title span,
+.ant-steps-item-container .ant-steps-item-content .ant-steps-item-title div {
+  color: var(--foreground) !important;
+}
+
+.ant-steps-item-container .ant-steps-item-content .ant-steps-item-description,
+.ant-steps-item-container .ant-steps-item-content .ant-steps-item-description *,
+.ant-steps-item-container .ant-steps-item-content .ant-steps-item-description span,
+.ant-steps-item-container .ant-steps-item-content .ant-steps-item-description div {
+  color: var(--muted-foreground) !important;
+}
+
+/* Steps 내부 모든 요소 강제 */
+.ant-steps-item-content *,
+.ant-steps-item-content span,
+.ant-steps-item-content div,
+.ant-steps-item-content p {
+  color: inherit !important;
+}
+
+/* 다크모드에서 Progress와 Steps 텍스트 강제 적용 */
+.dark .ant-progress *,
+.dark .ant-progress span,
+.dark .ant-progress div,
+.dark .ant-progress p,
+.dark .ant-progress-circle .ant-progress-text,
+.dark .ant-progress-circle .ant-progress-text svg,
+.dark .ant-progress-circle .ant-progress-text svg text,
+.dark .ant-progress-circle .ant-progress-text svg * {
+  color: var(--foreground) !important;
+  fill: var(--foreground) !important;
+}
+
+.dark .ant-steps-item-title,
+.dark .ant-steps-item-title *,
+.dark .ant-steps-item-title span,
+.dark .ant-steps-item-title div,
+.dark .ant-steps-item-container .ant-steps-item-content .ant-steps-item-title,
+.dark .ant-steps-item-container .ant-steps-item-content .ant-steps-item-title *,
+.dark .ant-steps-item-container .ant-steps-item-content .ant-steps-item-title span,
+.dark .ant-steps-item-container .ant-steps-item-content .ant-steps-item-title div {
+  color: var(--foreground) !important;
+}
+
+.dark .ant-steps-item-description,
+.dark .ant-steps-item-description *,
+.dark .ant-steps-item-description span,
+.dark .ant-steps-item-description div,
+.dark .ant-steps-item-container .ant-steps-item-content .ant-steps-item-description,
+.dark .ant-steps-item-container .ant-steps-item-content .ant-steps-item-description *,
+.dark .ant-steps-item-container .ant-steps-item-content .ant-steps-item-description span,
+.dark .ant-steps-item-container .ant-steps-item-content .ant-steps-item-description div {
+  color: var(--muted-foreground) !important;
+}
+
+.ant-steps-item-icon {
+  background-color: var(--surface) !important;
+  border-color: var(--border) !important;
+}
+
+.ant-steps-item-icon > .ant-steps-icon {
+  color: var(--muted-foreground) !important;
+}
+
+.ant-steps-item-process .ant-steps-item-icon {
+  background-color: var(--brand-main) !important;
+  border-color: var(--brand-main) !important;
+}
+
+.ant-steps-item-process .ant-steps-item-icon > .ant-steps-icon {
+  color: var(--brand-main-foreground) !important;
+}
+
+.ant-steps-item-finish .ant-steps-item-icon {
+  background-color: var(--brand-main) !important;
+  border-color: var(--brand-main) !important;
+}
+
+.ant-steps-item-finish .ant-steps-item-icon > .ant-steps-icon {
+  color: var(--brand-main-foreground) !important;
+}
+
+.ant-steps-item-finish .ant-steps-item-title {
+  color: var(--foreground) !important;
+}
+
+.ant-steps-item-finish > .ant-steps-item-container > .ant-steps-item-content > .ant-steps-item-title::after {
+  background-color: var(--brand-main) !important;
+}
+
+.ant-steps-item-wait .ant-steps-item-icon {
+  background-color: var(--surface) !important;
+  border-color: var(--border) !important;
+}
+
+.ant-steps-item-wait .ant-steps-item-icon > .ant-steps-icon {
+  color: var(--muted-foreground) !important;
+}
+
+.ant-steps-item-wait .ant-steps-item-title {
+  color: var(--muted-foreground) !important;
+}
+
+.ant-steps-item-error .ant-steps-item-icon {
+  background-color: var(--status-danger) !important;
+  border-color: var(--status-danger) !important;
+}
+
+.ant-steps-item-error .ant-steps-item-icon > .ant-steps-icon {
+  color: var(--destructive-foreground) !important;
+}
+
+.ant-steps-item-tail {
+  background-color: var(--border) !important;
+}
+
+.ant-steps-item-tail::after {
+  background-color: var(--border) !important;
+}
+
+.ant-steps-item-finish > .ant-steps-item-container > .ant-steps-item-tail::after {
+  background-color: var(--brand-main) !important;
+}
+
+/* ============================================================================ 
+   GLOBAL AUTO-HIDE SCROLLBAR
+   ============================================================================ */
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+  background: transparent !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(150, 150, 150, 0.25);
+  border-radius: 10px;
+  opacity: 0 !important;
+  transition: opacity 0.25s ease;
+}
+
+*:hover::-webkit-scrollbar-thumb {
+  opacity: 0.45 !important;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+
+*:hover {
+  scrollbar-color: rgba(150, 150, 150, 0.4) transparent;
+}
+
+/* ============================================================
+   Radix Select — HOOVER 시에만 스크롤바 표시
+   ============================================================ */
+
+/* 스크롤 대상은 Select.Viewport */
+.wj-select-content [data-radix-select-viewport]::-webkit-scrollbar {
+  width: 6px;
+}
+
+.wj-select-content [data-radix-select-viewport]::-webkit-scrollbar-thumb {
+  background: rgba(150,150,150,0.3);
+  border-radius: 10px;
+  opacity: 0 !important;
+  transition: opacity 0.25s ease;
+}
+
+/* Hover 시 나타남 */
+.wj-select-content:hover [data-radix-select-viewport]::-webkit-scrollbar-thumb,
+.wj-select-content [data-radix-select-viewport]:hover::-webkit-scrollbar-thumb {
+  opacity: 0.5 !important;
+}
+
+/* Firefox */
+.wj-select-content [data-radix-select-viewport] {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+
+.wj-select-content:hover [data-radix-select-viewport] {
+  scrollbar-color: rgba(150,150,150,0.5) transparent;
+}
+
+/* Infinite Moving Cards Animation */
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-50% - 0.5rem));
+  }
+}
+
+.animate-scroll {
+  animation: scroll var(--animation-duration, 40s) linear infinite;
+  animation-direction: var(--animation-direction, forwards);
+}
+
+.scroller {
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    white 20%,
+    white 80%,
+    transparent
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    white 20%,
+    white 80%,
+    transparent
+  );
+}

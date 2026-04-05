@@ -1,0 +1,22 @@
+# === frontend/Dockerfile.dev ===
+FROM node:20
+
+WORKDIR /app
+
+COPY package*.json ./
+
+RUN npm install
+
+# 🔥 소스 코드 전체 복사
+COPY . .
+
+# 🔥 자동 반영(Hot reload) 위해 CHOKIDAR 사용 강제 활성화
+ENV CHOKIDAR_USEPOLLING=true
+
+# 환경변수
+ENV NODE_ENV=development
+ENV VITE_ROOT=/app
+
+EXPOSE 3000
+
+CMD ["npm", "run", "dev", "--", "--host", "0.0.0.0", "--port", "3000"]

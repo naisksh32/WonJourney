@@ -1,0 +1,9 @@
+# 4. 환경 변수 & 비밀
+.env
+.env.local
+.env.*.local
+!.env.example
+
+__pycache__
+
+logs/

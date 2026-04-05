@@ -1,0 +1,21 @@
+# MCP Server 의존성
+
+# FastAPI & 서버
+fastapi==0.103.2
+uvicorn[standard]==0.23.2
+pydantic>=2.0.0
+
+# 재무 RAG (model 서버와 동일한 의존성)
+sentence-transformers>=2.2.2
+numpy>=1.24.0
+pydantic-settings>=2.0.0
+
+# LangChain (fs_rag 모듈이 필요로 함)
+langchain-core
+langchain-community
+
+# HTTP 클라이언트
+httpx>=0.24.0
+
+# 유틸리티
+python-dotenv

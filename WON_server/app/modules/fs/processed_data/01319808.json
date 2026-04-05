@@ -1,0 +1,1757 @@
+{
+    "name": "한일시멘트",
+    "code": "300720",
+    "dart_no": "01319808",
+    "industry": "",
+    "latest_period": "2025.Q2",
+    "indicators": [
+        {
+            "label": "부채비율",
+            "value": 73.825,
+            "unit": "%"
+        },
+        {
+            "label": "유동비율",
+            "value": 147.04,
+            "unit": "%"
+        },
+        {
+            "label": "ROE",
+            "value": 8.134,
+            "unit": "배"
+        }
+    ],
+    "statements": [
+        {
+            "period": "2020.Q3",
+            "sales": 654836489697,
+            "profit": 59656474193,
+            "assets": 2420749261008,
+            "liabilities": 1113517975475,
+            "equity": null,
+            "roe": null,
+            "fcf": null
+        },
+        {
+            "period": "2020.Q4",
+            "sales": 319448862175,
+            "profit": 40327610526,
+            "assets": 2399662741644,
+            "liabilities": 1041417958221,
+            "equity": 1358244783423,
+            "roe": 11.876389592859041,
+            "fcf": null
+        },
+        {
+            "period": "2021.Q1",
+            "sales": 260632728271,
+            "profit": 9341164462,
+            "assets": 2394654141771,
+            "liabilities": 1055641300175,
+            "equity": null,
+            "roe": null,
+            "fcf": null
+        },
+        {
+            "period": "2021.Q2",
+            "sales": 346696882121,
+            "profit": 42067459168,
+            "assets": 2347455179967,
+            "liabilities": 913657989222,
+            "equity": null,
+            "roe": null,
+            "fcf": null
+        },
+        {
+            "period": "2021.Q3",
+            "sales": 311807067496,
+            "profit": 22508379218,
+            "assets": 2384252016233,
+            "liabilities": 932936638448,
+            "equity": null,
+            "roe": null,
+            "fcf": null
+        },
+        {
+            "period": "2021.Q4",
+            "sales": 352716948445,
+            "profit": 12098246203,
+            "assets": 2370327907448,
+            "liabilities": 911950414994,
+            "equity": 1458377492454,
+            "roe": 3.3182756222169556,
+            "fcf": null
+        },
+        {
+            "period": "2022.Q1",
+            "sales": 284173989733,
+            "profit": -6078558321,
+            "assets": 2428289417986,
+            "liabilities": 966910110579,
+            "equity": null,
+            "roe": null,
+            "fcf": null
+        },
+        {
+            "period": "2022.Q2",
+            "sales": 411114511995,
+            "profit": 6078558321,
+            "assets": 2401824779583,
+            "liabilities": 898367104085,
+            "equity": null,
+            "roe": null,
+            "fcf": null
+        },
+        {
+            "period": "2022.Q3",
+            "sales": 372143686811,
+            "profit": 64376747350,
+            "assets": 2396209211211,
+            "liabilities": 878839354138,
+            "equity": null,
+            "roe": null,
+            "fcf": null
+        },
+        {
+            "period": "2022.Q4",
+            "sales": 420142523975,
+            "profit": 23241452088,
+            "assets": 2460836871897,
+            "liabilities": 885820287173,
+            "equity": 1575016584724,
+            "roe": 5.9025288529448074,
+            "fcf": null
+        },
+        {
+            "period": "2023.Q1",
+            "sales": 387117141465,
+            "profit": 23495055707,
+            "assets": 2583013910188,
+            "liabilities": 1020737526533,
+            "equity": null,
+            "roe": null,
+            "fcf": null
+        },
+        {
+            "period": "2023.Q2",
+            "sales": 494098174983,
+            "profit": -23495055707,
+            "assets": 2808337084367,
+            "liabilities": 1185100056130,
+            "equity": null,
+            "roe": null,
+            "fcf": null
+        },
+        {
+            "period": "2023.Q3",
+            "sales": 424474695947,
+            "profit": 131781654913,
+            "assets": 2857981476294,
+            "liabilities": 1192848248252,
+            "equity": 1665133228042,
+            "roe": 31.656723364522527,
+            "fcf": null
+        },
+        {
+            "period": "2023.Q4",
+            "sales": 493810971019,
+            "profit": 45930576071,
+            "assets": 2867925364376,
+            "liabilities": 1148706828729,
+            "equity": 1719218535647,
+            "roe": 10.686384568024629,
+            "fcf": null
+        },
+        {
+            "period": "2024.Q1",
+            "sales": 411647230774,
+            "profit": 55231381589,
+            "assets": 2969660582419,
+            "liabilities": 1261239247966,
+            "equity": 1708421334453,
+            "roe": 12.9315597915274,
+            "fcf": null
+        },
+        {
+            "period": "2024.Q2",
+            "sales": 498126903694,
+            "profit": 73853876300,
+            "assets": 2994047850696,
+            "liabilities": 1207067081084,
+            "equity": 1786980769612,
+            "roe": 16.53154360828082,
+            "fcf": null
+        },
+        {
+            "period": "2024.Q3",
+            "sales": 389403620276,
+            "profit": 54153311681,
+            "assets": 3028556108771,
+            "liabilities": 1197531982550,
+            "equity": 1831024126221,
+            "roe": 11.830168899579826,
+            "fcf": null
+        },
+        {
+            "period": "2024.Q4",
+            "sales": 442493503363,
+            "profit": 15777688133,
+            "assets": 2988334569492,
+            "liabilities": 1149514661177,
+            "equity": 1838819908315,
+            "roe": 3.4321334159271446,
+            "fcf": null
+        },
+        {
+            "period": "2025.Q1",
+            "sales": 298176368806,
+            "profit": 10581270206,
+            "assets": 2980696050642,
+            "liabilities": 1203802612989,
+            "equity": 1776893437653,
+            "roe": 2.381970686993186,
+            "fcf": null
+        },
+        {
+            "period": "2025.Q2",
+            "sales": 407647906673,
+            "profit": 24007408533,
+            "assets": 2941970220293,
+            "liabilities": 1130541486706,
+            "equity": 1811428733587,
+            "roe": 5.301320021673812,
+            "fcf": null
+        }
+    ],
+    "dividends": [
+        {
+            "period": "2023.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2023.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2023.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2023.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2024.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2024.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2024.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2024.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2023.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2023.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2023.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2023.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2021.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2021.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2021.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2021.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2023.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2023.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2023.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2023.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2024.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2024.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2024.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2024.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2024.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2024.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2024.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2024.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2022.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2022.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2022.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2022.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2018.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2018.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2018.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2018.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2021.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2021.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2021.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2021.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2023.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2023.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2023.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2023.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2025.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2025.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2025.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2025.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2022.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2022.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2022.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2022.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2024.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2024.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2024.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2024.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2020.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2020.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2020.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2020.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2019.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2019.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2019.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2019.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2020.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2020.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2020.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2020.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2020.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2020.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2020.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2020.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2019.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2019.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2019.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2019.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2022.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2022.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2022.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2022.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2019.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2019.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2019.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2019.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2021.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2021.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2021.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2021.Q1",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2025.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2025.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2025.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2025.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2018.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2018.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2018.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2018.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2021.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2021.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2021.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2021.Q3",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2022.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2022.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2022.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2022.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2020.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2020.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2020.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2020.ANNUAL",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2019.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2019.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2019.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        },
+        {
+            "period": "2019.Q2",
+            "record_date": null,
+            "payment_date": null,
+            "amount": 0
+        }
+    ],
+    "visualizations": {
+        "quarterly": {
+            "labels": [
+                "2020.Q3",
+                "2020.Q4",
+                "2021.Q1",
+                "2021.Q2",
+                "2021.Q3",
+                "2021.Q4",
+                "2022.Q1",
+                "2022.Q2",
+                "2022.Q3",
+                "2022.Q4",
+                "2023.Q1",
+                "2023.Q2",
+                "2023.Q3",
+                "2023.Q4",
+                "2024.Q1",
+                "2024.Q2",
+                "2024.Q3",
+                "2024.Q4",
+                "2025.Q1",
+                "2025.Q2"
+            ],
+            "revenue": [
+                654836489697,
+                319448862175,
+                260632728271,
+                346696882121,
+                311807067496,
+                352716948445,
+                284173989733,
+                411114511995,
+                372143686811,
+                420142523975,
+                387117141465,
+                494098174983,
+                424474695947,
+                493810971019,
+                411647230774,
+                498126903694,
+                389403620276,
+                442493503363,
+                298176368806,
+                407647906673
+            ],
+            "op_income": [
+                75639826592,
+                57155736623,
+                15289533102,
+                59983621955,
+                33618403027,
+                11505873382,
+                -3638710320,
+                64330037909,
+                24810998123,
+                32482120800,
+                27324406981,
+                84892721515,
+                69582724566,
+                64715851279,
+                55567212855,
+                106995901926,
+                73262044075,
+                35564353829,
+                16958987449,
+                47495853427
+            ],
+            "net_income": [
+                59656474193,
+                40327610526,
+                9341164462,
+                42067459168,
+                22508379218,
+                12098246203,
+                -6078558321,
+                6078558321,
+                64376747350,
+                23241452088,
+                23495055707,
+                -23495055707,
+                131781654913,
+                45930576071,
+                55231381589,
+                73853876300,
+                54153311681,
+                15777688133,
+                10581270206,
+                24007408533
+            ],
+            "cogs": [
+                498457129243,
+                222288086001,
+                209835611160,
+                242936079986,
+                237855401069,
+                291561404413,
+                248769454647,
+                298884780083,
+                295788631950,
+                336129352444,
+                313686463143,
+                356565916583,
+                308776444658,
+                365138612030,
+                312147563615,
+                336918673358,
+                270697950843,
+                345346966923,
+                245105102738,
+                302209311126
+            ],
+            "sga": [
+                80739533862,
+                40005039551,
+                34660247239,
+                43381139706,
+                40139369651,
+                51086941643,
+                39043245406,
+                47899694003,
+                51544056738,
+                51531050731,
+                46106271341,
+                52639536885,
+                46115526723,
+                63956507710,
+                43932454304,
+                54212328410,
+                45443625358,
+                61582182611,
+                36112278619,
+                57942742120
+            ],
+            "interest_exp": [
+                7512583500,
+                5575655361,
+                4645606786,
+                4037806995,
+                4118645648,
+                4369960100,
+                4888059574,
+                7908898310,
+                3958252918,
+                1908202360,
+                5624549912,
+                7565565183,
+                6501909270,
+                5074300886,
+                5625136792,
+                7138684353,
+                7578368731,
+                7380278017,
+                7756413672,
+                7063405502
+            ]
+        },
+        "revenue_ratio": {
+            "labels": [
+                "2020.Q3",
+                "2020.Q4",
+                "2021.Q1",
+                "2021.Q2",
+                "2021.Q3",
+                "2021.Q4",
+                "2022.Q1",
+                "2022.Q2",
+                "2022.Q3",
+                "2022.Q4",
+                "2023.Q1",
+                "2023.Q2",
+                "2023.Q3",
+                "2023.Q4",
+                "2024.Q1",
+                "2024.Q2",
+                "2024.Q3",
+                "2024.Q4",
+                "2025.Q1",
+                "2025.Q2"
+            ],
+            "cogs_ratio": [
+                76.11932705119129,
+                69.58487329944737,
+                80.51007736135797,
+                70.07160794172165,
+                76.28287677348793,
+                82.6615805388393,
+                87.54124713550847,
+                72.70110184936382,
+                79.48237265145967,
+                80.00364953869818,
+                81.03140614127545,
+                72.16499364630684,
+                72.74319237548941,
+                73.9429930599802,
+                75.82889918343051,
+                67.6371163371191,
+                69.51603342853765,
+                78.04565813923244,
+                82.20138427450992,
+                74.13488605705538
+            ],
+            "sga_ratio": [
+                12.329724310164673,
+                12.523143541229611,
+                13.298501484802422,
+                12.512699693347585,
+                12.873142989780026,
+                14.483835230550627,
+                13.739204436930935,
+                11.651180536186608,
+                13.850579376932329,
+                12.265135707631034,
+                11.910160104643301,
+                10.653659444666259,
+                10.864140351197282,
+                12.951617413040262,
+                10.672355118579558,
+                10.88323638172788,
+                11.67005723413425,
+                13.917081752154223,
+                12.111046480177452,
+                14.213918720421523
+            ],
+            "op_income_ratio": [
+                11.550948638644034,
+                17.89198315932302,
+                5.866313568303014,
+                17.301459877007268,
+                10.781796351499079,
+                3.2620698927922764,
+                -1.2804515724394079,
+                15.647717614449569,
+                6.667047971608,
+                7.731214753670781,
+                7.0584337540812445,
+                17.1813469090269,
+                16.3926672733133,
+                13.105389526979542,
+                13.498745697989929,
+                21.47964728115302,
+                18.813909337328095,
+                8.037260108613333,
+                5.687569245312623,
+                11.6511952225231
+            ]
+        },
+        "icr": {
+            "labels": [
+                "2020.Q3",
+                "2020.Q4",
+                "2021.Q1",
+                "2021.Q2",
+                "2021.Q3",
+                "2021.Q4",
+                "2022.Q1",
+                "2022.Q2",
+                "2022.Q3",
+                "2022.Q4",
+                "2023.Q1",
+                "2023.Q2",
+                "2023.Q3",
+                "2023.Q4",
+                "2024.Q1",
+                "2024.Q2",
+                "2024.Q3",
+                "2024.Q4",
+                "2025.Q1",
+                "2025.Q2"
+            ],
+            "icr_ratio": [
+                10.068417421516846,
+                10.25094503200231,
+                3.2911810676866873,
+                14.85549508168109,
+                8.162489784311738,
+                2.632947010660349,
+                -0.7444079322098704,
+                8.133881027103508,
+                6.268168971763517,
+                17.02236695693008,
+                4.85806107306529,
+                11.220935840425499,
+                10.701891040998794,
+                12.753648775056103,
+                9.878375390626411,
+                14.98818222450688,
+                9.667257780070138,
+                4.818836600339415,
+                2.186447005814107,
+                6.724214461926556
+            ]
+        },
+        "net_income": {
+            "labels": [
+                "2020.Q3",
+                "2020.Q4",
+                "2021.Q1",
+                "2021.Q2",
+                "2021.Q3",
+                "2021.Q4",
+                "2022.Q1",
+                "2022.Q2",
+                "2022.Q3",
+                "2022.Q4",
+                "2023.Q1",
+                "2023.Q2",
+                "2023.Q3",
+                "2023.Q4",
+                "2024.Q1",
+                "2024.Q2",
+                "2024.Q3",
+                "2024.Q4",
+                "2025.Q1",
+                "2025.Q2"
+            ],
+            "net_income": [
+                59656474193,
+                40327610526,
+                9341164462,
+                42067459168,
+                22508379218,
+                12098246203,
+                -6078558321,
+                6078558321,
+                64376747350,
+                23241452088,
+                23495055707,
+                -23495055707,
+                131781654913,
+                45930576071,
+                55231381589,
+                73853876300,
+                54153311681,
+                15777688133,
+                10581270206,
+                24007408533
+            ],
+            "net_income_ratio": [
+                9.110132854783902,
+                12.62412088477178,
+                3.5840335647667656,
+                12.133786410377386,
+                7.218687953020419,
+                3.4300155567620836,
+                -2.139026983683905,
+                1.4785560090065435,
+                17.298895462035585,
+                5.531801891441712,
+                6.0692367220127945,
+                -4.755139139667612,
+                31.045821145827336,
+                9.301246583529785,
+                13.417163401087665,
+                14.826317501085734,
+                13.906730410625723,
+                3.565631588506455,
+                3.5486615684438774,
+                5.8892510276663455
+            ]
+        },
+        "growth": {
+            "labels": [
+                "2023.Q3",
+                "2023.ANNUAL",
+                "2024.Q1",
+                "2024.Q2",
+                "2024.Q3",
+                "2024.ANNUAL",
+                "2025.Q1",
+                "2025.Q2"
+            ],
+            "yoy_revenue_growth": [
+                22.321,
+                20.969,
+                6.337,
+                3.241,
+                -0.499,
+                -3.214,
+                -27.565,
+                -22.418
+            ],
+            "yoy_op_income_growth": [
+                112.626,
+                108.939,
+                103.361,
+                44.865,
+                29.717,
+                10.09,
+                -69.48,
+                -60.351
+            ]
+        },
+        "stability": {
+            "labels": [
+                "2023.Q3",
+                "2023.ANNUAL",
+                "2024.Q1",
+                "2024.Q2",
+                "2024.Q3",
+                "2024.ANNUAL",
+                "2025.Q1",
+                "2025.Q2"
+            ],
+            "debt_ratio": [
+                71.637,
+                66.816,
+                73.825,
+                67.548,
+                65.402,
+                62.514,
+                67.748,
+                62.412
+            ],
+            "current_ratio": [
+                148.867,
+                159.843,
+                147.04,
+                146.803,
+                157.749,
+                149.117,
+                120.654,
+                111.189
+            ]
+        },
+        "cash_flow_ttm": {
+            "labels": [
+                "2021.Q2",
+                "2021.Q3",
+                "2021.Q4",
+                "2022.Q1",
+                "2022.Q2",
+                "2022.Q3",
+                "2022.Q4",
+                "2023.Q1",
+                "2023.Q2",
+                "2023.Q3",
+                "2023.Q4",
+                "2024.Q1",
+                "2024.Q2",
+                "2024.Q3",
+                "2024.Q4",
+                "2025.Q1",
+                "2025.Q2"
+            ],
+            "fcf": [
+                137654506412,
+                101634364318,
+                46103734211,
+                15091844748,
+                -22044925774,
+                -72747479568,
+                -111680647194,
+                -89016422905,
+                -49847474047,
+                4029618447,
+                -211520418519,
+                -199002888392,
+                -209855065065,
+                -188339039406,
+                71607223861,
+                61686427713,
+                21919274891
+            ],
+            "ocf": [
+                200936650313,
+                147640127196,
+                105443536555,
+                94048899407,
+                64898666195,
+                16630007103,
+                -923101943,
+                11369426683,
+                90914022790,
+                176747428666,
+                0,
+                46801798366,
+                -2232534579,
+                12920000065,
+                244721371887,
+                215033848107,
+                186971092174
+            ],
+            "icf": [
+                -18012471176,
+                -32029118824,
+                4314044248,
+                -92424139693,
+                -107280565589,
+                -550181152,
+                66799708218,
+                115562228064,
+                -79332664258,
+                -222895543381,
+                -254526316427,
+                -265731600372,
+                -174792741200,
+                -104000507978,
+                -187884841206,
+                -160136768802,
+                -165339615242
+            ],
+            "ffcf": [
+                -244986225630,
+                -157383241385,
+                -111837014369,
+                -30039217107,
+                20246704985,
+                -33758089106,
+                22568483679,
+                9168376449,
+                160432049175,
+                175954180657,
+                79224155220,
+                57080159367,
+                -62706853260,
+                -45625470591,
+                -25277364170,
+                -61399491230,
+                -48003171396
+            ],
+            "capex": [
+                63282143901,
+                46005762878,
+                59339802344,
+                78957054659,
+                86943591969,
+                89377486671,
+                110757545251,
+                100385849588,
+                140761496837,
+                172717810219,
+                211520418519,
+                245804686758,
+                207622530486,
+                201259039471,
+                173114148026,
+                153347420394,
+                165051817283
+            ]
+        },
+        "asset_composition": {
+            "labels": [
+                "2020.Q3",
+                "2020.Q4",
+                "2021.Q1",
+                "2021.Q2",
+                "2021.Q3",
+                "2021.Q4",
+                "2022.Q1",
+                "2022.Q2",
+                "2022.Q3",
+                "2022.Q4",
+                "2023.Q1",
+                "2023.Q2",
+                "2023.Q3",
+                "2023.Q4",
+                "2024.Q1",
+                "2024.Q2",
+                "2024.Q3",
+                "2024.Q4",
+                "2025.Q1",
+                "2025.Q2"
+            ],
+            "total_assets": [
+                2420749261008,
+                2399662741644,
+                2394654141771,
+                2347455179967,
+                2384252016233,
+                2370327907448,
+                2428289417986,
+                2401824779583,
+                2396209211211,
+                2460836871897,
+                2583013910188,
+                2808337084367,
+                2857981476294,
+                2867925364376,
+                2969660582419,
+                2994047850696,
+                3028556108771,
+                2988334569492,
+                2980696050642,
+                2941970220293
+            ],
+            "current_assets": [
+                703718605852,
+                666684816392,
+                660631452642,
+                592682162963,
+                636418916721,
+                602918548505,
+                646693777224,
+                621206417209,
+                622999675748,
+                630383484045,
+                714179312675,
+                848867487266,
+                881081026361,
+                856337708561,
+                922307389559,
+                905517498603,
+                934027157583,
+                868324491310,
+                840469872761,
+                777404394301
+            ],
+            "non_current_assets": [
+                1717030655156,
+                1732977925252,
+                1734022689129,
+                1754773017004,
+                1747833099512,
+                1767409358943,
+                1781595640762,
+                1780618362374,
+                1773209535463,
+                1830453387852,
+                1868834597513,
+                1959469597101,
+                1976900449933,
+                2011587655815,
+                2047353192860,
+                2088530352093,
+                2094528951188,
+                2120010078182,
+                2140226177881,
+                2164565825992
+            ]
+        },
+        "equity_composition": {
+            "labels": [
+                "2020.Q3",
+                "2020.Q4",
+                "2021.Q1",
+                "2021.Q2",
+                "2021.Q3",
+                "2021.Q4",
+                "2022.Q1",
+                "2022.Q2",
+                "2022.Q3",
+                "2022.Q4",
+                "2023.Q1",
+                "2023.Q2",
+                "2023.Q3",
+                "2023.Q4",
+                "2024.Q1",
+                "2024.Q2",
+                "2024.Q3",
+                "2024.Q4",
+                "2025.Q1",
+                "2025.Q2"
+            ],
+            "total_equity": [
+                0,
+                1358244783423,
+                0,
+                0,
+                0,
+                1458377492454,
+                0,
+                0,
+                0,
+                1575016584724,
+                0,
+                0,
+                1665133228042,
+                1719218535647,
+                1708421334453,
+                1786980769612,
+                1831024126221,
+                1838819908315,
+                1776893437653,
+                1811428733587
+            ],
+            "capital_stock": [
+                34630770000,
+                34630770000,
+                34630770000,
+                34630770000,
+                34630770000,
+                34630770000,
+                34630770000,
+                34630770000,
+                34630770000,
+                34630770000,
+                34630770000,
+                34630770000,
+                34630770000,
+                34630770000,
+                34630770000,
+                34630770000,
+                34630770000,
+                34630770000,
+                34630770000,
+                34630770000
+            ],
+            "capital_surplus": [
+                712988750855,
+                713774465099,
+                713786444869,
+                728836414525,
+                728836414525,
+                728836414525,
+                759030044964,
+                759030044964,
+                759069773425,
+                752194576847,
+                752194576847,
+                752194576847,
+                752194576847,
+                752194576847,
+                752194576847,
+                752194576847,
+                762094617026,
+                762043664730,
+                762043664730,
+                762043664730
+            ],
+            "retained_earnings": [
+                527584106901,
+                559281916346,
+                537227642133,
+                576330580723,
+                596659969986,
+                607313414042,
+                566540499259,
+                611668832890,
+                629962208719,
+                657519397751,
+                639718445708,
+                699402700072,
+                744052090355,
+                782130435068,
+                780394542577,
+                848203290479,
+                897705858172,
+                907642217432,
+                848179590692,
+                868927343777
+            ],
+            "other_capital": [
+                -21630800787,
+                -21630800787,
+                -21630800787,
+                -21630800787,
+                -21630800787,
+                -21630800787,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+            ]
+        },
+        "liabilities_composition": {
+            "labels": [
+                "2020.Q3",
+                "2020.Q4",
+                "2021.Q1",
+                "2021.Q2",
+                "2021.Q3",
+                "2021.Q4",
+                "2022.Q1",
+                "2022.Q2",
+                "2022.Q3",
+                "2022.Q4",
+                "2023.Q1",
+                "2023.Q2",
+                "2023.Q3",
+                "2023.Q4",
+                "2024.Q1",
+                "2024.Q2",
+                "2024.Q3",
+                "2024.Q4",
+                "2025.Q1",
+                "2025.Q2"
+            ],
+            "total_liabilities": [
+                1113517975475,
+                1041417958221,
+                1055641300175,
+                913657989222,
+                932936638448,
+                911950414994,
+                966910110579,
+                898367104085,
+                878839354138,
+                885820287173,
+                1020737526533,
+                1185100056130,
+                1192848248252,
+                1148706828729,
+                1261239247966,
+                1207067081084,
+                1197531982550,
+                1149514661177,
+                1203802612989,
+                1130541486706
+            ],
+            "current_liabilities": [
+                596569780754,
+                598307147062,
+                623057417412,
+                515864056763,
+                473382680745,
+                492669740385,
+                536423599500,
+                497819076523,
+                472964579761,
+                485429196799,
+                581331090758,
+                553206153679,
+                591856871515,
+                535736987386,
+                627250454979,
+                616826674645,
+                592097621132,
+                582312093269,
+                696594872833,
+                699176027369
+            ],
+            "non_current_liabilities": [
+                516948194721,
+                443110811159,
+                432583882763,
+                397793932459,
+                459553957703,
+                419280674609,
+                430486511079,
+                400548027562,
+                405874774377,
+                400391090374,
+                439406435775,
+                631893902451,
+                600991376737,
+                612969841343,
+                633988792987,
+                590240406439,
+                605434361418,
+                567202567908,
+                507207740156,
+                431365459337
+            ]
+        },
+        "market_cap": null
+    }
+}

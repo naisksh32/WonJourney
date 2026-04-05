@@ -1,0 +1,1 @@
+# Optional redis bootstrap helpers

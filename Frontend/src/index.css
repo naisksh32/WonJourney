@@ -1,0 +1,230 @@
+/* Ant Design CSS - @import는 반드시 최상단에 위치 */
+@import 'antd/dist/reset.css';
+
+@import "./styles/globals.css";   /* 🔥 반드시 최상단 */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =====================
+   Noto Sans KR Font (1순위)
+===================== */
+
+@font-face {
+  font-family: 'Noto Sans KR';
+  src: url('/fonts/Noto_Sans_KR/NotoSansKR-Thin.ttf') format('truetype');
+  font-weight: 100;
+}
+
+@font-face {
+  font-family: 'Noto Sans KR';
+  src: url('/fonts/Noto_Sans_KR/NotoSansKR-ExtraLight.ttf') format('truetype');
+  font-weight: 200;
+}
+
+@font-face {
+  font-family: 'Noto Sans KR';
+  src: url('/fonts/Noto_Sans_KR/NotoSansKR-Light.ttf') format('truetype');
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: 'Noto Sans KR';
+  src: url('/fonts/Noto_Sans_KR/NotoSansKR-Regular.ttf') format('truetype');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Noto Sans KR';
+  src: url('/fonts/Noto_Sans_KR/NotoSansKR-Medium.ttf') format('truetype');
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: 'Noto Sans KR';
+  src: url('/fonts/Noto_Sans_KR/NotoSansKR-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: 'Noto Sans KR';
+  src: url('/fonts/Noto_Sans_KR/NotoSansKR-Bold.ttf') format('truetype');
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: 'Noto Sans KR';
+  src: url('/fonts/Noto_Sans_KR/NotoSansKR-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: 'Noto Sans KR';
+  src: url('/fonts/Noto_Sans_KR/NotoSansKR-Black.ttf') format('truetype');
+  font-weight: 900;
+}
+
+/* =====================
+   Wooridaum Font (2순위)
+===================== */
+
+@font-face {
+  font-family: 'Wooridaum';
+  src: url('/fonts/Wooridaum/WooridaumR.ttf') format('truetype');
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Wooridaum';
+  src: url('/fonts/Wooridaum/WooridaumB.ttf') format('truetype');
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: 'Wooridaum';
+  src: url('/fonts/Wooridaum/WooridaumL.ttf') format('truetype');
+  font-weight: 300;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* =====================
+   Animation Keyframes
+===================== */
+
+@keyframes fadeInSlideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInSlideRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInSlideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =====================
+   슬라이딩 애니메이션 프리셋
+===================== */
+
+@layer utilities {
+  /* 기본 슬라이딩 트랜지션 */
+  .slide-transition {
+    @apply transition-all duration-500 ease-in-out;
+    transition-property: opacity, transform, max-height;
+  }
+
+  /* 슬라이딩 표시 상태 */
+  .slide-visible {
+    @apply opacity-100 translate-y-0;
+  }
+
+  /* 슬라이딩 숨김 상태 (위에서 아래로) */
+  .slide-hidden-up {
+    @apply opacity-0 max-h-0 overflow-hidden translate-y-[-20px];
+  }
+
+  /* 슬라이딩 숨김 상태 (아래에서 위로) */
+  .slide-hidden-down {
+    @apply opacity-0 max-h-0 overflow-hidden translate-y-[20px];
+  }
+
+  /* 슬라이딩 숨김 상태 (왼쪽에서 오른쪽으로) */
+  .slide-hidden-left {
+    @apply opacity-0 max-h-0 overflow-hidden translate-x-[-20px];
+  }
+
+  /* 슬라이딩 숨김 상태 (오른쪽에서 왼쪽으로) */
+  .slide-hidden-right {
+    @apply opacity-0 max-h-0 overflow-hidden translate-x-[20px];
+  }
+}
+
+/* =====================
+   PDF 인쇄 스타일
+===================== */
+
+@media print {
+  /* 헤더와 사이드바 숨기기 */
+  nav,
+  [data-slot="navbar"],
+  aside,
+  [data-slot="sidebar"],
+  [data-slot="sidebar-detail"],
+  .fixed,
+  .sticky {
+    display: none !important;
+  }
+
+  /* 메인 콘텐츠만 표시 */
+  main {
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* 컨테이너 스타일 조정 */
+  .container {
+    max-width: 100% !important;
+    padding: 1rem !important;
+  }
+
+  /* 페이지 브레이크 방지 */
+  .no-break {
+    page-break-inside: avoid;
+  }
+
+  /* 배경색 제거 (인쇄 시 잉크 절약) */
+  * {
+    background: white !important;
+    color: black !important;
+  }
+
+  /* 버튼 숨기기 (공유링크 생성, PDF 생성 버튼 등) */
+  button {
+    display: none !important;
+  }
+
+  /* 인쇄 시에만 표시할 요소 */
+  .print-only {
+    display: block !important;
+  }
+}

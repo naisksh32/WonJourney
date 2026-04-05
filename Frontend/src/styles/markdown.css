@@ -1,0 +1,388 @@
+/* src/styles/markdown.css */
+
+/* ========================================
+   마크다운 콘텐츠 범용 스타일시트
+   ======================================== */
+
+/* 전체 래퍼 */
+.markdown-body {
+  font-family: 'Noto Sans KR', 'Wooridaum';
+  color: var(--foreground);
+  line-height: 1.7;
+  font-size: 0.95rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* ========================================
+   제목 스타일
+   ======================================== */
+
+.markdown-body h1 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--foreground);
+  margin: 2rem 0 1rem;
+  line-height: 1.2;
+}
+
+.markdown-body h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--foreground);
+  margin: 2.5rem 0 1.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--border);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.markdown-body h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--foreground);
+  margin: 2rem 0 0.875rem;
+}
+
+.markdown-body h4 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--foreground);
+  margin: 1.5rem 0 0.75rem;
+}
+
+/* ========================================
+   문단 및 텍스트
+   ======================================== */
+
+.markdown-body p {
+  margin: 1rem 0;
+  color: var(--muted-foreground);
+  line-height: 1.8;
+}
+
+.markdown-body strong {
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.markdown-body em {
+  font-style: italic;
+  color: var(--muted-foreground);
+}
+
+/* ========================================
+   리스트
+   ======================================== */
+
+.markdown-body ul,
+.markdown-body ol {
+  padding-left: 1.75rem;
+  margin: 1rem 0;
+}
+
+.markdown-body ul {
+  list-style-type: none;
+}
+
+.markdown-body ul li {
+  position: relative;
+  margin: 0.6rem 0;
+  padding-left: 1.25rem;
+}
+
+.markdown-body ul li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--wj-blue);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.markdown-body ol {
+  list-style-type: decimal;
+  list-style-position: outside;
+}
+
+.markdown-body ol li {
+  margin: 0.6rem 0;
+  padding-left: 0.5rem;
+}
+
+.markdown-body li ul,
+.markdown-body li ol {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* ========================================
+   인용문 (Blockquote)
+   ======================================== */
+
+.markdown-body blockquote {
+  margin: 1.5rem 0;
+  padding: 1.25rem 1.5rem;
+  background: var(--wj-blue-50, #eff6ff);
+  border-left: 4px solid var(--wj-blue);
+  border-radius: 0 8px 8px 0;
+  color: var(--foreground);
+}
+
+.markdown-body blockquote p {
+  margin: 0.5rem 0;
+  color: var(--foreground);
+}
+
+.markdown-body blockquote p:first-child {
+  margin-top: 0;
+}
+
+.markdown-body blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+/* 📌 중요 표시가 있는 blockquote */
+.markdown-body blockquote p:first-child::first-line {
+  font-weight: 600;
+}
+
+/* ========================================
+   코드 블록
+   ======================================== */
+
+.markdown-body code {
+  font-family: 'Noto Sans KR', 'Wooridaum';
+  font-size: 0.875em;
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  background-color: var(--wj-gray-100, #f3f4f6);
+  color: #dc2626;
+}
+
+.markdown-body pre {
+  background-color: var(--surface-elevated, #1e293b);
+  padding: 1.25rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.12);
+}
+
+.markdown-body pre code {
+  background-color: transparent;
+  padding: 0;
+  color: #e5e7eb;
+  font-size: 0.9rem;
+}
+
+/* ========================================
+   테이블
+   ======================================== */
+
+.markdown-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  font-size: 0.9rem;
+  background-color: var(--background);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.1);
+}
+
+.markdown-body thead {
+  background-color: var(--surface-elevated, #1e293b);
+  color: var(--foreground);
+}
+
+.markdown-body th {
+  padding: 0.875rem;
+  text-align: left;
+  font-weight: 600;
+  border: 1px solid var(--border);
+}
+
+.markdown-body td {
+  padding: 0.875rem;
+  border: 1px solid var(--border);
+  color: var(--muted-foreground);
+}
+
+.markdown-body tbody tr:nth-child(odd) {
+  background-color: var(--wj-gray-50, #f9fafb);
+}
+
+.markdown-body tbody tr:hover {
+  background-color: var(--wj-gray-100, #f3f4f6);
+  transition: background-color 0.2s;
+}
+
+/* ========================================
+   이미지
+   ======================================== */
+
+.markdown-body img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 1.5rem 0;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.12);
+}
+
+/* 가로 정렬 이미지 묶음 */
+.image-row {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: nowrap; /* overflow되면 스크롤 하도록 유지하고 싶으면 nowrap, 줄바꿈 원하면 wrap */
+  margin: 1.5rem 0;
+}
+
+/* 이미지 크기 통일 */
+.image-row img {
+  width: 300px;     /* 원하는 고정 width */
+  height: auto;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+
+
+/* ========================================
+   구분선
+   ======================================== */
+
+.markdown-body hr {
+  border: none;
+  border-top: 2px solid var(--border);
+  margin: 2.5rem 0;
+}
+
+/* ========================================
+   링크
+   ======================================== */
+
+.markdown-body a {
+  color: var(--wj-blue);
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 1px solid transparent;
+  transition: border-bottom-color 0.2s;
+}
+
+.markdown-body a:hover {
+  border-bottom-color: var(--wj-blue);
+}
+
+/* ========================================
+   특수 컨텐츠 카드 스타일
+   ======================================== */
+
+/* 카드 래퍼 */
+.markdown-body .content-card {
+  background: var(--background);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.1);
+  border: 1px solid var(--border);
+}
+
+/* 정보 박스 (파란색) */
+.markdown-body .info-box {
+  background: var(--wj-blue-50, #eff6ff);
+  padding: 1.25rem;
+  border-radius: 8px;
+  margin: 1.5rem 0;
+  border-left: 4px solid var(--wj-blue);
+}
+
+/* 경고/주의 박스 (노란색) */
+.markdown-body .warning-box {
+  background: #fef3c7;
+  padding: 1.25rem;
+  border-radius: 8px;
+  margin: 1.5rem 0;
+  border-left: 4px solid #f59e0b;
+}
+
+/* 성공/팁 박스 (초록색) */
+.markdown-body .success-box {
+  background: #d1fae5;
+  padding: 1.25rem;
+  border-radius: 8px;
+  margin: 1.5rem 0;
+  border-left: 4px solid #10b981;
+}
+
+/* 다크 박스 */
+.markdown-body .dark-box {
+  background: var(--surface-elevated, #1e293b);
+  color: var(--foreground);
+  padding: 1.25rem;
+  border-radius: 8px;
+  margin: 1.5rem 0;
+}
+
+.markdown-body .dark-box p {
+  color: #e5e7eb;
+}
+
+.markdown-body .dark-box strong {
+  color: #ffffff;
+}
+
+/* ========================================
+   반응형 디자인
+   ======================================== */
+
+@media (max-width: 768px) {
+  .markdown-body {
+    font-size: 0.9rem;
+  }
+
+  .markdown-body h1 {
+    font-size: 1.75rem;
+  }
+
+  .markdown-body h2 {
+    font-size: 1.4rem;
+  }
+
+  .markdown-body h3 {
+    font-size: 1.2rem;
+  }
+
+  .markdown-body table {
+    font-size: 0.85rem;
+  }
+
+  .markdown-body th,
+  .markdown-body td {
+    padding: 0.6rem 0.5rem;
+  }
+}
+
+/* ========================================
+   스크롤바 커스터마이징 (선택사항)
+   ======================================== */
+
+.markdown-body::-webkit-scrollbar {
+  width: 8px;
+}
+
+.markdown-body::-webkit-scrollbar-track {
+  background: var(--wj-gray-50, #f9fafb);
+}
+
+.markdown-body::-webkit-scrollbar-thumb {
+  background: var(--wj-gray-300, #cbd5e1);
+  border-radius: 4px;
+}
+
+.markdown-body::-webkit-scrollbar-thumb:hover {
+  background: var(--wj-gray-400, #94a3b8);
+}

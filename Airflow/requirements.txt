@@ -1,0 +1,15 @@
+# --- Airflow Core & DB ---
+apache-airflow-providers-mysql
+requests>=2.31.0  # 모델 서버 API 요청용 필수
+
+# --- Data Handling ---
+pandas>=2.0.0
+numpy>=1.24.0
+
+# --- Web Scraping (Airflow가 수행) ---
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+feedparser>=6.0.10
+
+# --- Utilities ---
+python-dotenv

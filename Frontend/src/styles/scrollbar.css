@@ -1,0 +1,60 @@
+/* =======================
+   ✨ Global Custom Scrollbar
+======================= */
+
+/* --- 기본 전역 설정 (스크롤이 레이아웃에 영향 X) --- */
+html {
+  overflow-y: scroll; /* 항상 스크롤 영역 예약 */
+  scrollbar-gutter: stable; /* ✅ 스크롤 생겨도 레이아웃 안 밀림 */
+}
+
+/* --- 기본 스크롤바 스타일 --- */
+* {
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: rgba(255, 255, 255, 0.3) transparent;
+}
+
+/* --- WebKit (Chrome, Edge, Safari) --- */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.25);
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* --- 마우스 움직임이 있을 때만 표시 --- */
+body:hover::-webkit-scrollbar {
+  opacity: 1;
+}
+
+/* --- 테마 맞춤 (dark theme 대응) --- */
+body.dark ::-webkit-scrollbar-thumb {
+  background-color: rgba(180, 180, 180, 0.35);
+}
+body.dark ::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(220, 220, 220, 0.5);
+}
+
+/* --- 스크롤바 숨김 유틸리티 클래스 --- */
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}

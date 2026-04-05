@@ -1,0 +1,72 @@
+/* 1. 전체 테마 (다크 모드) */
+.marketPageBody { /* Changed from body to a class for React component */
+    font-family: 'Noto Sans KR', 'Wooridaum'; 
+    margin: 0; 
+    background-color: #1a1a1a; 
+    color: #f0f0f0;
+    overflow: hidden; 
+}
+.chartTitle { /* Changed from .chart-title to camelCase for CSS Modules */
+    text-align: center; 
+    margin: 20px 0; 
+    font-size: 24px; 
+    font-weight: bold; 
+}
+.heatmapChart { /* Changed from #heatmap-chart to a class for React component */
+    background-color: #1a1a1a;
+    cursor: move; 
+}
+
+/* 2. 사각형 (종목) */
+.heatmapChart rect { /* Adjusted for class */
+    stroke: none;
+}
+.heatmapChart rect:hover { /* Adjusted for class */
+    opacity: 0.8;
+}
+
+/* 3. 텍스트 스타일 */
+.stockLabelName, .stockLabelChange { /* Changed to camelCase for CSS Modules */
+    pointer-events: none;
+    fill: #ffffff;
+    font-weight: bold;
+    text-anchor: middle;
+    font-family: 'Noto Sans KR', 'Wooridaum'; /* Added font-family */
+}
+
+.sectorLabel { /* Changed to camelCase for CSS Modules */
+    pointer-events: none;
+    fill: #f0f0f0;
+    font-size: 14px;
+    font-weight: bold;
+    font-family: 'Noto Sans KR', 'Wooridaum'; /* Added font-family */
+}
+
+/* 4. 다크 모드 툴팁 (너비 고정) */
+#tooltip { /* Keeping ID as D3.js directly targets it */
+    position: absolute; opacity: 0; pointer-events: none; background: rgba(10, 10, 10, 0.9);
+    color: #f0f0f0; padding: 10px; border-radius: 5px; border: 1px solid #555;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3); font-size: 12px; line-height: 1.6; transition: opacity 0.2s;
+    width: 180px; /* 차트를 위해 너비 고정 */
+}
+.tooltipName { font-weight: bold; font-size: 14px; margin-bottom: 5px; font-family: 'Noto Sans KR', 'Wooridaum'; } /* Added font-family */
+.tooltipSector { color: #aaa; font-family: 'Noto Sans KR', 'Wooridaum'; } /* Added font-family */
+.tooltipChange { font-weight: bold; font-family: 'Noto Sans KR', 'Wooridaum'; } /* Added font-family */.tooltipChange.positive { color: #5CB85C; }
+.tooltipChange.negative { color: #D9534F; }
+.tooltipChange.zero { color: #CCCCCC; }
+
+/* 5. 스파크라인 차트 스타일 */
+#sparkline-chart { /* Keeping ID as D3.js directly targets it */
+    margin-top: 8px;
+}
+#sparkline-chart svg {
+    display: block;
+    margin: 0 auto;
+}
+#sparkline-chart .sparkline {
+    fill: none;
+    stroke-width: 1.5;
+}
+#sparkline-chart .sparkline.positive { stroke: #5CB85C; }
+#sparkline-chart .sparkline.negative { stroke: #D9534F; }
+#sparkline-chart .sparkline.zero { stroke: #CCCCCC; }
